@@ -38,7 +38,7 @@ import java.util.Set;
 import java.util.WeakHashMap;
 
 import app.morphe.extension.crimera.PikoUtils;
-import app.morphe.extension.crimera.downloader.MediaType;
+import app.morphe.extension.crimera.legacydownloader.MediaType;
 import app.morphe.extension.instagram.constants.UI;
 import app.morphe.extension.instagram.entity.MediaData;
 import app.morphe.extension.instagram.utils.Pref;
