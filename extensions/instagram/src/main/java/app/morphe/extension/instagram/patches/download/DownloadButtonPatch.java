@@ -39,7 +39,7 @@ import java.util.WeakHashMap;
 
 import app.morphe.extension.crimera.PikoUtils;
 import app.morphe.extension.crimera.legacydownloader.MediaType;
-import app.morphe.extension.instagram.constants.UI;
+import app.morphe.extension.instagram.ui.InstagramUi;
 import app.morphe.extension.instagram.entity.MediaData;
 import app.morphe.extension.instagram.utils.Pref;
 import app.morphe.extension.shared.Logger;
@@ -989,7 +989,7 @@ public class DownloadButtonPatch {
         ImageView button = new ImageView(context);
         button.setTag(BUTTON_TAG);
         button.setContentDescription(str("piko_download_button"));
-        UI.setThemedIcon(button, UI.DRAWABLE_DOWNLOAD_ICON);
+        InstagramUi.setThemedIcon(button, InstagramUi.DRAWABLE_DOWNLOAD_ICON);
         if (surface != Surface.FEED) {
             // Reels and stories draw white icons over the media.
             button.setColorFilter(Color.WHITE);
