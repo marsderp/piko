@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.13.0",
+  "version": "3.14.0",
   "patches": [
     {
       "name": "Add ability to copy media link",
@@ -1673,9 +1673,9 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "456.0.0.53.78",
+              "version": "458.0.0.58.163",
               "versionCodes": {
-                "ARM64_V8A": 386214534
+                "ARM64_V8A": 386421780
               },
               "isExperimental": false,
               "minSdk": 28,
